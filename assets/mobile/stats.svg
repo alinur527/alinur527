@@ -125,10 +125,10 @@
 <g class="w9"><rect x="16" y="451" width="11.5" height="11.5" rx="1.7" fill="#b91421"/><rect x="29" y="451" width="11.5" height="11.5" rx="1.7" fill="#b91421"/><rect x="42" y="451" width="11.5" height="11.5" rx="1.7" fill="#b91421"/><rect x="55" y="451" width="11.5" height="11.5" rx="1.7" fill="#e55853"/><rect x="68" y="451" width="11.5" height="11.5" rx="1.7" fill="#e55853"/><rect x="81" y="451" width="11.5" height="11.5" rx="1.7" fill="#e55853"/><rect x="94" y="451" width="11.5" height="11.5" rx="1.7" fill="#823548"/><rect x="107" y="451" width="11.5" height="11.5" rx="1.7" fill="#823548"/><rect x="120" y="451" width="11.5" height="11.5" rx="1.7" fill="#823548"/><rect x="133" y="451" width="11.5" height="11.5" rx="1.7" fill="#823548"/></g>
 <rect x="158" y="339.83" width="10" height="10" rx="2" fill="#ef302e"/>
 <text x="175" y="348.83" fill="#e1dadd" font-size="13.3" font-weight="500" text-anchor="start">JavaScript</text>
-<text x="321" y="348.83" fill="#fff9f7" font-size="13.3" font-weight="600" text-anchor="end">79.0%</text>
+<text x="321" y="348.83" fill="#fff9f7" font-size="13.3" font-weight="600" text-anchor="end">78.8%</text>
 <rect x="158" y="361.5" width="10" height="10" rx="2" fill="#ffd2c2"/>
 <text x="175" y="370.5" fill="#e1dadd" font-size="13.3" font-weight="500" text-anchor="start">Python</text>
-<text x="321" y="370.5" fill="#fff9f7" font-size="13.3" font-weight="600" text-anchor="end">6.2%</text>
+<text x="321" y="370.5" fill="#fff9f7" font-size="13.3" font-weight="600" text-anchor="end">6.4%</text>
 <rect x="158" y="383.17" width="10" height="10" rx="2" fill="#ff8b7c"/>
 <text x="175" y="392.17" fill="#e1dadd" font-size="13.3" font-weight="500" text-anchor="start">HTML</text>
 <text x="321" y="392.17" fill="#fff9f7" font-size="13.3" font-weight="600" text-anchor="end">4.3%</text>

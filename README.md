@@ -122,7 +122,7 @@ From 2025-12-18 through 2026-12-17, GitHub recorded **99 contributions**, includ
 
 Language share by bytes across public, non-fork repositories
 
-JavaScript 79.0% · Python 6.2% · HTML 4.3% · CSS 3.8% · TypeScript 2.5% · Other 4.2%
+JavaScript 78.8% · Python 6.4% · HTML 4.3% · CSS 3.8% · TypeScript 2.5% · Other 4.2%
 
 [Daily counts](./art/activity.json) · [Method and artwork credits](./docs/NOTES.md)
 

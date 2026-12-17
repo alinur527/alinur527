@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 336 52" width="336" height="52" role="img" font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,DejaVu Sans Mono,monospace">
+<title>Selected projects</title>
+<rect x="0.5" y="0.5" width="335" height="51" rx="12" stroke="#281a1e" fill="#080809"/>
+<rect x="16" y="20" width="11" height="11" rx="2" fill="#ff302f"/>
+<text x="37" y="32" fill="#fff9f7" font-size="18" font-weight="700" text-anchor="start">projects</text>
+<text x="139.84" y="31" fill="#aaa2a7" font-size="13" font-weight="400" text-anchor="start">ls ~/projects</text>
+<style>@media (prefers-color-scheme:light){[stroke="#281a1e"]{stroke:#e6d8d9}[fill="#080809"]{fill:#fffcfb}[fill="#ff302f"]{fill:#d01720}[fill="#fff9f7"]{fill:#211216}[fill="#aaa2a7"]{fill:#68565d}}</style>
+</svg>

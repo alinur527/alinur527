@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 172" width="414" height="172" role="img" font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,DejaVu Sans Mono,monospace">
+<title>Scout.AI · Public</title><desc>Track a player in a football clip and map their movement on screen.</desc>
+<rect x="0.5" y="0.5" width="413" height="171" rx="12" stroke="#281a1e" fill="#080809"/>
+<text x="20" y="41" fill="#ff4d4e" font-size="24" font-weight="700" text-anchor="start">Scout.AI</text>
+<rect x="150.8" y="19" width="85" height="27" rx="13" stroke="#2c2023" fill="#100d0f"/>
+<g transform="translate(160.8 27) scale(1)"><g transform="translate(0 0) scale(1.5)"><path fill="#ff4d4e" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1z"/></g></g>
+<text x="177.8" y="37" fill="#e1dadd" font-size="13.5" font-weight="500" text-anchor="start">Public</text>
+<g transform="translate(340 19) scale(1)"><g transform="translate(0 0) scale(2.45)"><path fill="#ff302f" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM16 0h1v1h-1zM17 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM20 0h1v1h-1zM0 1h1v1h-1zM20 1h1v1h-1zM0 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM20 2h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM16 3h1v1h-1zM11 4h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM9 6h1v1h-1zM4 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM20 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM3 9h1v1h-1zM20 9h1v1h-1zM0 10h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM4 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1z"/></g></g>
+<text x="20" y="80" fill="#e1dadd" font-size="17" font-weight="400" text-anchor="start">Track a player in a football clip</text>
+<text x="20" y="103" fill="#e1dadd" font-size="17" font-weight="400" text-anchor="start">and map their movement on screen.</text>
+<rect x="20" y="124" width="374" height="1" fill="#2c2023"/>
+<rect x="20" y="144" width="4" height="8" rx="1" fill="#ff302f"/>
+<rect x="26" y="144" width="4" height="8" rx="1" fill="#ff4d4e"/>
+<rect x="32" y="144" width="4" height="8" rx="1" fill="#44191c"/>
+<text x="47" y="153" fill="#aaa2a7" font-size="15.5" font-weight="500" text-anchor="start">Python · OpenCV · React</text>
+</svg>

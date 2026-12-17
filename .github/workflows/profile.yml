@@ -1,0 +1,70 @@
+name: Refresh GitHub profile
+
+on:
+  schedule:
+    - cron: '53 19 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'art/portrait.grid'
+      - 'tools/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: profile-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'alinur527/alinur527'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Verify generator, snapshot and published files
+        run: |
+          python3 -m unittest discover -s tools -p 'test_*.py' -v
+          python3 tools/build.py --check
+      - name: Check live API on preview branches
+        if: github.ref != 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/build.py --refresh
+          python3 tools/build.py --check
+          git diff --stat
+          git diff -- README.md
+
+  refresh:
+    if: github.repository == 'alinur527/alinur527' && github.ref == 'refs/heads/main'
+    needs: verify
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Update the public snapshot and render charts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/build.py --refresh
+          python3 tools/build.py --check
+          python3 -m unittest discover -s tools -p 'test_*.py'
+      - name: Publish changed data only
+        run: |
+          git add -- README.md art/activity.json ':(glob)assets/**/stats.svg' ':(glob)assets/**/streak.svg'
+          if git diff --cached --quiet; then
+            echo "Profile already up to date."
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh GitHub activity ($(date -u +%F))"
+          git push origin HEAD:refs/heads/main

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 172" width="414" height="172" role="img" font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,DejaVu Sans Mono,monospace">
+<title>LifeOS · Private</title><desc>A Telegram Mini App and dashboard for notes, reminders and workouts.</desc>
+<rect x="0.5" y="0.5" width="413" height="171" rx="12" stroke="#281a1e" fill="#080809"/>
+<text x="20" y="41" fill="#ff4d4e" font-size="24" font-weight="700" text-anchor="start">LifeOS</text>
+<rect x="121.6" y="19" width="92" height="27" rx="13" stroke="#2c2023" fill="#100d0f"/>
+<g transform="translate(131.6 27) scale(1)"><g transform="translate(0 0) scale(1.5)"><path fill="#aaa2a7" d="M2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM1 2h1v1h-1zM5 2h1v1h-1zM0 3h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM6 3h1v1h-1zM0 4h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1z"/></g></g>
+<text x="148.6" y="37" fill="#e1dadd" font-size="13.5" font-weight="500" text-anchor="start">Private</text>
+<g transform="translate(340 19) scale(1)"><g transform="translate(0 0) scale(2.45)"><path fill="#ff302f" d="M6 0h1v1h-1zM6 1h1v1h-1zM5 2h1v1h-1zM7 2h1v1h-1zM5 3h1v1h-1zM7 3h1v1h-1zM13 3h1v1h-1zM5 4h1v1h-1zM7 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM0 5h1v1h-1zM1 5h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM7 5h1v1h-1zM11 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM18 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM9 9h1v1h-1zM9 10h1v1h-1z"/></g></g>
+<text x="20" y="80" fill="#e1dadd" font-size="17" font-weight="400" text-anchor="start">A Telegram Mini App and dashboard</text>
+<text x="20" y="103" fill="#e1dadd" font-size="17" font-weight="400" text-anchor="start">for notes, reminders and workouts.</text>
+<rect x="20" y="124" width="374" height="1" fill="#2c2023"/>
+<rect x="20" y="144" width="4" height="8" rx="1" fill="#ff302f"/>
+<rect x="26" y="144" width="4" height="8" rx="1" fill="#ff4d4e"/>
+<rect x="32" y="144" width="4" height="8" rx="1" fill="#44191c"/>
+<text x="47" y="153" fill="#aaa2a7" font-size="15.5" font-weight="500" text-anchor="start">TypeScript · React · PostgreSQL</text>
+<style>@media (prefers-color-scheme:light){[stroke="#281a1e"]{stroke:#e6d8d9}[fill="#080809"]{fill:#fffcfb}[fill="#ff4d4e"]{fill:#bc1222}[stroke="#2c2023"]{stroke:#eedee0}[fill="#100d0f"]{fill:#fff5f3}[fill="#aaa2a7"]{fill:#68565d}[fill="#e1dadd"]{fill:#36262a}[fill="#ff302f"]{fill:#d01720}[fill="#2c2023"]{fill:#eedee0}[fill="#44191c"]{fill:#f1cac7}}</style>
+</svg>

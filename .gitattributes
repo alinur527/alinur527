@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.svg text eol=lf linguist-generated=true
+art/activity.json text eol=lf linguist-generated=true
+*.grid text eol=lf

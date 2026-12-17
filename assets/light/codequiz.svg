@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 414 172" width="414" height="172" role="img" font-family="ui-monospace,SFMono-Regular,Consolas,Liberation Mono,DejaVu Sans Mono,monospace">
+<title>CodeQuiz · Public</title><desc>Practice C and C++ with flashcards, timed quizzes and error review.</desc>
+<rect x="0.5" y="0.5" width="413" height="171" rx="12" stroke="#e6d8d9" fill="#fffcfb"/>
+<text x="20" y="41" fill="#bc1222" font-size="24" font-weight="700" text-anchor="start">CodeQuiz</text>
+<rect x="150.8" y="19" width="85" height="27" rx="13" stroke="#eedee0" fill="#fff5f3"/>
+<g transform="translate(160.8 27) scale(1)"><g transform="translate(0 0) scale(1.5)"><path fill="#bc1222" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM3 3h1v1h-1zM6 3h1v1h-1zM2 4h1v1h-1zM6 4h1v1h-1zM1 5h1v1h-1zM6 5h1v1h-1zM0 6h1v1h-1z"/></g></g>
+<text x="177.8" y="37" fill="#36262a" font-size="13.5" font-weight="500" text-anchor="start">Public</text>
+<g transform="translate(340 19) scale(1)"><g transform="translate(0 0) scale(2.45)"><path fill="#d01720" d="M12 0h1v1h-1zM4 1h1v1h-1zM12 1h1v1h-1zM16 1h1v1h-1zM3 2h1v1h-1zM11 2h1v1h-1zM17 2h1v1h-1zM2 3h1v1h-1zM11 3h1v1h-1zM18 3h1v1h-1zM1 4h1v1h-1zM10 4h1v1h-1zM19 4h1v1h-1zM0 5h1v1h-1zM10 5h1v1h-1zM20 5h1v1h-1zM1 6h1v1h-1zM10 6h1v1h-1zM19 6h1v1h-1zM2 7h1v1h-1zM9 7h1v1h-1zM18 7h1v1h-1zM3 8h1v1h-1zM9 8h1v1h-1zM17 8h1v1h-1zM4 9h1v1h-1zM8 9h1v1h-1zM16 9h1v1h-1zM8 10h1v1h-1z"/></g></g>
+<text x="20" y="80" fill="#36262a" font-size="17" font-weight="400" text-anchor="start">Practice C and C++ with flashcards,</text>
+<text x="20" y="103" fill="#36262a" font-size="17" font-weight="400" text-anchor="start">timed quizzes and error review.</text>
+<rect x="20" y="124" width="374" height="1" fill="#eedee0"/>
+<rect x="20" y="144" width="4" height="8" rx="1" fill="#d01720"/>
+<rect x="26" y="144" width="4" height="8" rx="1" fill="#bc1222"/>
+<rect x="32" y="144" width="4" height="8" rx="1" fill="#f1cac7"/>
+<text x="47" y="153" fill="#68565d" font-size="15.5" font-weight="500" text-anchor="start">JavaScript · React · Vite</text>
+</svg>

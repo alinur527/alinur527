@@ -2,7 +2,7 @@
 
 from drawing import Canvas, group, rect, stamp, text
 
-# 16 unit tiles. Each symbol uses a primary colour and a highlight.
+# Each symbol fits a 16 × 16 pixel tile.
 TILES = {
     "React": (
         "59d6fd",
@@ -294,12 +294,173 @@ yy....yy.zz...zz
 .x..x......x..x.
 """,
     ),
+    "C++": (
+        "65a9f1",
+        "3379bc",
+        """
+.......xx.......
+.....xxxxxx.....
+...xxxxxxxxxx...
+.xxxyyyyyxxxxx..
+xxxyyyyyyyxxxxx.
+xxyyyxxxyyxxxxxx
+xxyyxxxxxzzzzzzz
+xxyyxxxxxzyzzzyz
+xxyyxxxxxyyyzyyy
+xxyyxxxxxzyzzzyz
+xxyyyzzzyyzzzzzz
+.zzyyyyyyyzzzzz.
+..zzyyyyyzzzzz..
+....zzzzzzzz....
+......zzzz......
+.......zz.......
+""",
+    ),
+    "REST API": (
+        "b694ff",
+        "7743c2",
+        """
+..xxx......xxx..
+.xx..........xx.
+.x.......y....x.
+.x........y...x.
+.x..yyyyyyyy..x.
+xx........y...xx
+x........y.....x
+x.....y........x
+xx...y........xx
+.x..yyyyyyyy..x.
+.x...y........x.
+.x....y.......x.
+.xx..........xx.
+..xxx......xxx..
+""",
+    ),
+    "Supabase": (
+        "40da98",
+        "008759",
+        """
+........x.......
+.......xx.......
+......xxx.......
+.....xxxx.......
+....xxxxx.......
+....xxxxx.......
+...xxxxxxyyyyyy.
+..xxxxxxxyyyyyy.
+.xxxxxxxyyyyyy..
+.xxxxxxxyyyyy...
+.......yyyyy....
+.......yyyyy....
+.......yyyy.....
+.......yyy......
+.......yy.......
+.......y........
+""",
+    ),
+    "Playwright": (
+        "61d35e",
+        "309936",
+        """
+y........y......
+yyyyyyyyyy......
+yyyyyyyyyy.....x
+yy..yy..yy...xxx
+yyyyyyyxxxxxxxxx
+yyyyy..xxxxxxxxx
+.yy..yyxx..xx..x
+.yyyyyyxxxxxxxxx
+..yyyyyxxxxxxxxx
+...yyyyxx.xxxx.x
+....yy..xx....xx
+........xxxxxxx.
+.........xxxxx..
+..........xxx...
+""",
+    ),
+    "Vercel": (
+        "f7f6f6",
+        "21181b",
+        """
+.......xx.......
+.......xx.......
+......xxxx......
+.....xxxxxx.....
+.....xxxxxx.....
+....xxxxxxxx....
+....xxxxxxxx....
+...xxxxxxxxxx...
+..xxxxxxxxxxxx..
+..xxxxxxxxxxxx..
+.xxxxxxxxxxxxxx.
+.xxxxxxxxxxxxxx.
+xxxxxxxxxxxxxxxx
+""",
+    ),
+    "Cloudflare": (
+        "ff802e",
+        "d4530b",
+        """
+.....xxxx.......
+....xxxxxx......
+...xxxxxxxx.....
+...xxxxxxxx..yy.
+.xxxxxxxxxxyyyyy
+xxxxxxxxxx.yyyyy
+xxxxxxxxx.yyyyyy
+....xxxx..yyyyyy
+..xxxxxx.yyyyyy.
+""",
+    ),
+    "OpenAI": (
+        "f1ece9",
+        "241b1d",
+        """
+......xxxx......
+.....x....x.....
+..xxx...xx.xxx..
+.x..x.xx..x...x.
+.x..xx.....xx.x.
+.x..x..xx....xx.
+.x..x.x..xx..x.x
+x.x.xx....x..x.x
+x.x..x....xx.x.x
+x.x..xx..x.x..x.
+.xx....xx..x..x.
+.x.xx.....xx..x.
+.x...x..xx.x..x.
+..xxx.xx...xxx..
+.....x....x.....
+......xxxx......
+""",
+    ),
+    "Tailwind CSS": (
+        "35c9ee",
+        "0081a5",
+        """
+......xxxx......
+.....xxxxxx....x
+....xx..xxxx..xx
+....x....xxxxxx.
+..........xxxx..
+..xxxx..........
+.xxxxxx....x....
+xx..xxxx..xx....
+x....xxxxxx.....
+......xxxx......
+""",
+    ),
 }
 HIGHLIGHTS = {
     "Java": ("69b3ef", "166aa5"),
     "Python": ("ffda54", "d99700"),
     "Vite": ("ffe255", "f49810"),
     "OpenCV": ("75d860", "2a9138"),
+    "C++": ("ffffff", "ffffff"),
+    "REST API": ("5bdac9", "007c73"),
+    "Supabase": ("21a46f", "0b6349"),
+    "Playwright": ("ff514b", "d62e27"),
+    "Cloudflare": ("ffbb43", "ed8a12"),
 }
 STACK = [
     "TypeScript",
@@ -318,6 +479,14 @@ STACK = [
     "OpenCV",
     "Whisper",
     "Ollama",
+    "C++",
+    "REST API",
+    "Supabase",
+    "Playwright",
+    "Vercel",
+    "Cloudflare",
+    "OpenAI",
+    "Tailwind CSS",
 ]
 INITIALS = {
     "T": ["xxxxx", "..x..", "..x..", "..x..", "..x..", "..x..", "..x.."],

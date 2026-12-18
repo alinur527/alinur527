@@ -7,7 +7,6 @@ from github_stats import USER
 
 PROFILE = f"https://github.com/{USER}"
 TELEGRAM = "https://t.me/Flanate1"
-QUIZ = "https://florate.me/codequiz/"
 ROLE = "AI & Full-Stack Developer"
 LOCATION = "Astana, Kazakhstan"
 BIO = (
@@ -86,10 +85,9 @@ PROJECTS = {
         "lines": ("Track a player in a football clip", "and map their movement on screen."),
         "stack": ("Python", "OpenCV", "React"),
     },
-    "codequiz": {
-        "title": "CodeQuiz",
-        "url": PROFILE + "/codequiz",
-        "lines": ("Practice C and C++ with flashcards,", "timed quizzes and error review."),
-        "stack": ("JavaScript", "React", "Vite"),
+    "qazan": {
+        "title": "QAZAN-Business",
+        "lines": ("Restaurants track meal passes,", "guest visits and sales by dish."),
+        "stack": ("Spring Boot", "Next.js", "PostgreSQL"),
     },
 }

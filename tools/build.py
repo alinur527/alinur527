@@ -14,7 +14,7 @@ import github_stats as github
 import identity
 import projects
 import stack
-from content import BIO, HISTORY, LOCATION, PROFILE, PROJECTS, QUIZ, ROLE, TELEGRAM
+from content import BIO, HISTORY, LOCATION, PROFILE, PROJECTS, ROLE, TELEGRAM
 
 ROOT = Path(__file__).resolve().parents[1]
 SNAPSHOT = Path("art/activity.json")
@@ -100,8 +100,6 @@ def plain_text(data):
         lines.append(f"- **{name}** {' '.join(item['lines'])} {' · '.join(item['stack'])}")
     lines.extend(
         [
-            "",
-            f"[Open CodeQuiz in your browser]({QUIZ})",
             "",
             "#### GitHub activity",
             "",

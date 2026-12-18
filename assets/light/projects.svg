@@ -4,5 +4,5 @@
 <rect x="24" y="24" width="11" height="11" rx="2" fill="#d01720"/>
 <text x="45" y="36" fill="#211216" font-size="20" font-weight="700" text-anchor="start">projects</text>
 <text x="157.6" y="35" fill="#68565d" font-size="14" font-weight="400" text-anchor="start">ls ~/projects</text>
-<text x="822" y="35" fill="#68565d" font-size="14" font-weight="400" text-anchor="end">2 public · 2 private</text>
+<text x="822" y="35" fill="#68565d" font-size="14" font-weight="400" text-anchor="end">1 public · 3 private</text>
 </svg>

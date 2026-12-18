@@ -20,7 +20,7 @@
   <source media="(max-width: 669px), (min-width: 768px) and (max-width: 1049px)" srcset="./assets/mobile/stack.svg" width="100%">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg" width="100%">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/stack.svg" width="100%">
-  <img src="./assets/still/stack.svg" width="100%" alt="Tech stack · TypeScript, JavaScript, React, Next.js, Node.js, Vite, Java, Spring Boot, Python, FastAPI, PostgreSQL, Docker, Git, OpenCV, Whisper, Ollama"></picture>
+  <img src="./assets/still/stack.svg" width="100%" alt="Tech stack · TypeScript, JavaScript, React, Next.js, Node.js, Vite, Java, Spring Boot, Python, FastAPI, PostgreSQL, Docker, Git, OpenCV, Whisper, Ollama, C++, REST API, Supabase, Playwright, Vercel, Cloudflare, OpenAI, Tailwind CSS"></picture>
 
 <picture>
   <source media="(max-width: 669px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 1049px) and (prefers-reduced-motion: reduce)" srcset="./assets/still/mobile/stats.svg" width="100%">
@@ -63,11 +63,11 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/scout.svg" width="49%">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/scout.svg" width="49%">
   <img src="./assets/dark/scout.svg" width="49%" alt="Scout.AI · Public. Track a player in a football clip and map their movement on screen. Python · OpenCV · React"></picture></a>
-<a href="https://github.com/alinur527/codequiz"><picture>
-  <source media="(max-width: 669px), (min-width: 768px) and (max-width: 1049px)" srcset="./assets/mobile/codequiz.svg" width="100%">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/codequiz.svg" width="49%">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/light/codequiz.svg" width="49%">
-  <img src="./assets/dark/codequiz.svg" width="49%" alt="CodeQuiz · Public. Practice C and C++ with flashcards, timed quizzes and error review. JavaScript · React · Vite"></picture></a>
+<picture>
+  <source media="(max-width: 669px), (min-width: 768px) and (max-width: 1049px)" srcset="./assets/mobile/qazan.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/qazan.svg" width="49%">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/light/qazan.svg" width="49%">
+  <img src="./assets/dark/qazan.svg" width="49%" alt="QAZAN-Business · Private. Restaurants track meal passes, guest visits and sales by dish. Spring Boot · Next.js · PostgreSQL"></picture>
 </p>
 
 <p align="center">
@@ -103,16 +103,14 @@ I build software that turns speech and video into useful records. I work on ever
 
 #### Stack
 
-TypeScript · JavaScript · React · Next.js · Node.js · Vite · Java · Spring Boot · Python · FastAPI · PostgreSQL · Docker · Git · OpenCV · Whisper · Ollama
+TypeScript · JavaScript · React · Next.js · Node.js · Vite · Java · Spring Boot · Python · FastAPI · PostgreSQL · Docker · Git · OpenCV · Whisper · Ollama · C++ · REST API · Supabase · Playwright · Vercel · Cloudflare · OpenAI · Tailwind CSS
 
 #### Projects
 
 - **Vionel (Private)** Recruiters review voice interviews with quotes from each transcript. FastAPI · Next.js · LiveKit
 - **LifeOS (Private)** A Telegram Mini App and dashboard for notes, reminders and workouts. TypeScript · React · PostgreSQL
 - **[Scout.AI](https://github.com/alinur527/Scout.AI)** Track a player in a football clip and map their movement on screen. Python · OpenCV · React
-- **[CodeQuiz](https://github.com/alinur527/codequiz)** Practice C and C++ with flashcards, timed quizzes and error review. JavaScript · React · Vite
-
-[Open CodeQuiz in your browser](https://florate.me/codequiz/)
+- **QAZAN-Business (Private)** Restaurants track meal passes, guest visits and sales by dish. Spring Boot · Next.js · PostgreSQL
 
 #### GitHub activity
 

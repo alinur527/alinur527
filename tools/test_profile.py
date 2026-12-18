@@ -131,9 +131,10 @@ class ProfileTests(unittest.TestCase):
         cls.readme = cls.files[Path("README.md")]
 
     def test_source_links_and_copy(self):
-        self.assertEqual(len(set(STACK)), 16)
-        self.assertEqual(list(PROJECTS), ["vionel", "lifeos", "scout", "codequiz"])
-        for key in ("vionel", "lifeos"):
+        self.assertEqual(len(STACK), 24)
+        self.assertEqual(len(set(STACK)), len(STACK))
+        self.assertEqual(list(PROJECTS), ["vionel", "lifeos", "scout", "qazan"])
+        for key in ("vionel", "lifeos", "qazan"):
             self.assertNotIn("url", PROJECTS[key])
             self.assertIn(PROJECTS[key]["title"] + " (Private)", self.readme)
         for example in HISTORY:
@@ -150,7 +151,19 @@ class ProfileTests(unittest.TestCase):
                 self.assertTrue((build.ROOT / url).is_file(), url)
             else:
                 self.assertEqual(urlsplit(url).scheme, "https")
-                self.assertIn(urlsplit(url).hostname, {"github.com", "t.me", "florate.me"})
+                self.assertIn(urlsplit(url).hostname, {"github.com", "t.me"})
+
+    def test_project_and_stack_variants(self):
+        for path, content in self.files.items():
+            if path.name == "stack.svg":
+                root = ElementTree.fromstring(content)
+                tiles = [g for g in root if re.fullmatch(r"t\d+", g.get("class", ""))]
+                self.assertEqual(["".join(g.itertext()) for g in tiles], STACK)
+                self.assertIn("24 tools", content)
+            elif path.name == "qazan.svg":
+                self.assertIn("QAZAN-Business · Private", content)
+            elif path.name == "projects.svg" and "mobile" not in path.parts:
+                self.assertIn("1 public · 3 private", content)
 
     def test_valid_markup_and_files(self):
         build.validate(self.files)

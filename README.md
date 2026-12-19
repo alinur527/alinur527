@@ -28,7 +28,7 @@
   <source media="(max-width: 669px), (min-width: 768px) and (max-width: 1049px)" srcset="./assets/mobile/stats.svg" width="100%">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stats.svg" width="100%">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/stats.svg" width="100%">
-  <img src="./assets/still/stats.svg" width="100%" alt="GitHub, last 365 days through 2026-12-18 · 81 commits, 7 PRs, 0 issues. 11 stars on 12 public repositories. Languages by bytes."></picture>
+  <img src="./assets/still/stats.svg" width="100%" alt="GitHub, last 365 days through 2026-12-19 · 81 commits, 7 PRs, 0 issues. 11 stars on 12 public repositories. Languages by bytes."></picture>
 
 <picture>
   <source media="(max-width: 669px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 1049px) and (prefers-reduced-motion: reduce)" srcset="./assets/still/mobile/streak.svg" width="100%">
@@ -36,7 +36,7 @@
   <source media="(max-width: 669px), (min-width: 768px) and (max-width: 1049px)" srcset="./assets/mobile/streak.svg" width="100%">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/streak.svg" width="100%">
   <source media="(prefers-color-scheme: light)" srcset="./assets/light/streak.svg" width="100%">
-  <img src="./assets/still/streak.svg" width="100%" alt="Contribution calendar · 101 contributions over 365 days. Current streak 1 day. Longest streak 6 days."></picture>
+  <img src="./assets/still/streak.svg" width="100%" alt="Contribution calendar · 101 contributions over 365 days. Current streak 0 days. Longest streak 6 days."></picture>
 
 <picture>
   <source media="(max-width: 669px), (min-width: 768px) and (max-width: 1049px)" srcset="./assets/mobile/projects.svg" width="100%">
@@ -114,7 +114,7 @@ TypeScript · JavaScript · React · Next.js · Node.js · Vite · Java · Sprin
 
 #### GitHub activity
 
-From 2025-12-19 through 2026-12-18, GitHub recorded **101 contributions**, including 81 commits, 7 pull requests and 0 issues. The current streak is 1 day. The longest streak in that period is 6 days.
+From 2025-12-20 through 2026-12-19, GitHub recorded **101 contributions**, including 81 commits, 7 pull requests and 0 issues. The current streak is 0 days. The longest streak in that period is 6 days.
 
 **12 public repositories** · **11 stars received**
 
